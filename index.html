@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link rel="icon" href="logo.jpg" type="image/x-icon">
+    <link rel="stylesheet" href="recep.css">
+    <title>MealMate</title>
+</head>
+<body>
+    
+    <header class="header">
+        <h1 id="logo">MealMate</h1>
+        <nav id="links">
+            <a href="#home">Home</a>
+            <a href="#category">Popular Recipes</a>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact Us</a>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="home">
+        <h1>Welcome to MealMate</h1>
+        <p class="paragraph">Discover and enjoy your favorite food recipes. Save, search and try new meals every day.</p>
+        <a href="#category">
+            <button class="explore-btn">Explore</button>
+        </a>
+    </section>
+
+    <section class="category" id="category">
+        <h1 id="recipes">Popular Recipes</h1>
+    <div class="search-btn">
+            <input type="search" placeholder="Search Recipes...">
+            <button class="search">Search</button>
+    </div>
+    </section>
+
+   <section id="about" class="about-section">
+    <div class="about-container">
+
+      
+        <div class="about-images">
+            <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?auto=format&fit=crop&w=800&q=80" class="big-img" alt="Cooking">
+            <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=800&q=80" class="small-img" alt="Dish">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=80" class="small-img" alt="Ingredients">
+        </div>
+
+        <!-- Text Content -->
+        <div class="about-content">
+            <h2>About MealMate</h2>
+            <p>
+                MealMate is your friendly cooking companion. We help you discover delicious 
+                recipes with simple steps, easy ingredients, and a beautifully organized layout.
+            </p>
+
+            <h3>Our Mission</h3>
+            <p>
+                To make cooking fun, stress-free, and accessible for everyone — 
+                from beginners to passionate home chefs.
+            </p>
+
+            <div class="about-features">
+                <div class="feature-box">
+                    <span>🍳</span>
+                    <p>Easy & simple recipes</p>
+                </div>
+
+                <div class="feature-box">
+                    <span>📖</span>
+                    <p>Step-by-step instructions</p>
+                </div>
+
+                <div class="feature-box">
+                    <span>🔥</span>
+                    <p>Popular & trending dishes</p>
+                </div>
+
+                <div class="feature-box">
+                    <span>🔍</span>
+                    <p>Smart recipe search</p>
+                </div>
+            </div>
+
+            <a href="#contact" class="contact-btn">Contact Us</a>
+        </div>
+    </div>
+</section>
+
+
+<section id="contact" class="contact-container">
+  
+  <div class="contact-left">
+    <h2>Contact Us</h2>
+    <p>Reach out anytime — we love helping our MealMate community!</p>
+
+    <div class="info-box">
+      <i class="ri-mail-line"></i> 
+      <span>mealmate@gmail.com</span>
+    </div>
+
+    <div class="info-box">
+      <i class="ri-phone-line"></i>
+      <span>+977-9800000000</span>
+    </div>
+
+    <div class="info-box">
+      <i class="ri-map-pin-2-line"></i>
+      <span>Kathmandu, Nepal</span>
+    </div>
+
+    <div class="socials">
+      <a href="#"><i class="ri-facebook-circle-line"></i></a>
+      <a href="#"><i class="ri-instagram-line"></i></a>
+      <a href="#"><i class="ri-twitter-x-line"></i></a>
+      <a href="#"><i class="ri-youtube-line"></i></a>
+    </div>
+
+    <!-- Google Map -->
+    <div class="map-box">
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3532.071945214799!2d85.32395927479605!3d27.717245924982915!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDQzJzAyLjEiTiA4NcKwMTknMjYuNyJF!5e0!3m2!1sen!2snp!4v1700000000000"  
+        width="100%" 
+        height="230" 
+        style="border:0;" 
+        allowfullscreen="" 
+        loading="lazy">
+      </iframe>
+    </div>
+
+  </div>
+
+  <!-- Contact Form -->
+  <form class="contact-form">
+
+    <div class="top-inputs">
+      <div class="input-box">
+        <i class="ri-mail-line"></i>
+        <input type="email" placeholder="Your Email" required>
+      </div>
+
+      <div class="input-box">
+        <i class="ri-phone-line"></i>
+        <input type="tel" placeholder="Phone Number" required>
+      </div>
+    </div>
+
+    <div class="input-box full">
+      <i class="ri-map-pin-line"></i>
+      <input type="text" placeholder="Your Location" required>
+    </div>
+
+    <div class="textarea-box">
+      <i class="ri-message-2-line"></i>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+    </div>
+
+    <button type="submit" class="send-btn">Send Message</button>
+
+  </form>
+</section>
+
+
+<section class="newsletter">
+  <h2>Join Our Newsletter</h2>
+  <p>Get tasty recipes delivered to your inbox every week!</p>
+
+  <div class="newsletter-box">
+    <input type="email" placeholder="Enter your email..." />
+    <button>Subscribe</button>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="footer-left">
+    <h2>MealMate</h2>
+    <p>Your daily companion for delicious food recipes.</p>
+  </div>
+
+  <div class="footer-links">
+    <a href="#">Home</a>
+    <a href="#recipes">Recipes</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <div class="footer-socials">
+    <i class="ri-facebook-circle-line"></i>
+    <i class="ri-instagram-line"></i>
+    <i class="ri-twitter-x-line"></i>
+    <i class="ri-youtube-line"></i>
+  </div>
+
+  <p class="copyright">© 2025 MealMate. All rights reserved.</p>
+</footer>
+
+    <div class="modal-backdrop" style="display:none;">
+    <div class="modal">
+        <button class="modal-close">&times;</button>
+        <h2 id="modal-title"></h2>
+        <img id="modal-img" src="" alt="" style="width:100%; border-radius:10px; margin:10px 0;">
+        <p id="modal-instructions"></p>
+    </div>
+</div>
+
+    <script src="r.js"></script>
+</body>
+</html>
+
